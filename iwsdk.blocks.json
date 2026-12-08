@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "starter": {
+    "id": "physics-toybox",
+    "version": "0.2.0"
+  },
+  "blocks": [
+    "kit",
+    "toy-box",
+    "hit-feedback",
+    "held",
+    "assets",
+    "panel",
+    "fx",
+    "game-state",
+    "room"
+  ]
+}
